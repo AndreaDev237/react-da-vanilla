@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #15121c;
+  color: #f2eee6;
+  line-height: 1.4;
+}
+
+.intestazione {
+  padding: 32px 24px;
+  text-align: center;
+  border-bottom: 4px solid #c8102e;
+}
+
+.intestazione p {
+  margin-top: 8px;
+  color: #b8b2a7;
+}
+
+.elenco-film {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 24px;
+}
+
+.card-film {
+  padding: 20px;
+  border-radius: 8px;
+  background: #241f2e;
+}
+
+.titolo-film {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.titolo-film h2 {
+  font-size: 1.2rem;
+}
+
+.badge-vietato {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #c8102e;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.regista,
+.info-sala {
+  margin-top: 4px;
+  color: #b8b2a7;
+  font-size: 0.9rem;
+}
+
+.orari {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.orario {
+  padding: 4px 10px;
+  border: 1px solid #f2c14e;
+  border-radius: 4px;
+  color: #f2c14e;
+  font-weight: 700;
+}
+
+.avviso-posti {
+  margin-top: 12px;
+  color: #f2c14e;
+  font-weight: 700;
+}
+
+.avviso-posti.esaurito {
+  color: #ff6b6b;
+}
+
+.pie-pagina {
+  padding: 24px;
+  text-align: center;
+  color: #b8b2a7;
+}

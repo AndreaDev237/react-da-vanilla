@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "L28/esercitazione-ai/caso-1-bacheca-corsi/index.html"
+        ],
+        "createdAt": "2026-12-19T10:12:44.138Z",
+        "reason": "Claude: pagina di partenza per un esercizio React, palette scelta per il tema (bacheca, biblioteca)"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "L28/esercitazione-ai/caso-3-biblioteca/index.html"
+        ],
+        "createdAt": "2026-12-19T10:12:44.142Z",
+        "reason": "Claude: pagina di partenza per un esercizio React, palette scelta per il tema (bacheca, biblioteca)"
+      }
+    ]
+  }
+}

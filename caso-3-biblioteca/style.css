@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fbf8f2;
+  color: #2a2420;
+  line-height: 1.4;
+}
+
+.intestazione {
+  padding: 32px 24px;
+  background: #6b3e26;
+  color: #fff;
+  text-align: center;
+}
+
+.intestazione p {
+  margin-top: 8px;
+}
+
+.contenuto {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 24px;
+}
+
+.riquadro-evidenza {
+  margin-bottom: 32px;
+  padding: 20px;
+  border: 2px dashed #c9a227;
+  border-radius: 8px;
+  background: #fff8e1;
+}
+
+.riquadro-evidenza h2 {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.sezione-genere {
+  margin-bottom: 32px;
+}
+
+.sezione-genere h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #6b3e26;
+}
+
+.conteggio {
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #7a6f66;
+}
+
+.griglia-libri {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card-libro {
+  padding: 16px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.08);
+}
+
+.autore {
+  margin-top: 4px;
+  color: #7a6f66;
+  font-style: italic;
+}
+
+.stato {
+  margin-top: 10px;
+  font-family: system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.stato.disponibile {
+  color: #2f8f4e;
+}
+
+.stato.in-prestito {
+  color: #b5462f;
+}
+
+.nessun-libro {
+  padding: 16px;
+  border-radius: 6px;
+  background: #f1ebe2;
+  color: #7a6f66;
+}
+
+.pie-pagina {
+  padding: 24px;
+  text-align: center;
+  color: #7a6f66;
+}
